@@ -26,7 +26,7 @@
       }
     ]
   },
-  "icon": "icon.png",
+  "icon": "images/icon.png",
   "galleryBanner": {
     "color": "#262626",
     "theme": "dark"

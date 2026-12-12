@@ -30,6 +30,14 @@ code --install-extension orca-theme-1.0.0.vsix
 2. Run **Preferences: Color Theme**
 3. Select **Orca Theme**
 
+## Releasing
+
+This project uses [release-please](https://github.com/googleapis/release-please) with [Conventional Commits](https://www.conventionalcommits.org/):
+
+1. Commit changes with conventional messages (`feat:`, `fix:`, `chore:`, ...)
+2. On push to `main`, release-please maintains a **Release PR** that bumps the version and updates the changelog
+3. Merging that PR creates a git tag and GitHub Release, packages the `.vsix`, publishes it to the [VS Marketplace](https://marketplace.visualstudio.com/) and [Open VSX](https://open-vsx.org/), and attaches it to the release
+
 ## License
 
 [MIT](LICENSE)
