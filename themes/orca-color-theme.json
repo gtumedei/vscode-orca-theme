@@ -8,6 +8,7 @@
     "activityBar.inactiveForeground": "#868686",
     "activityBarBadge.background": "#3B82F6",
     "activityBarBadge.foreground": "#FFFFFF",
+    "agents.background": "#181818",
     "badge.background": "#616161",
     "badge.foreground": "#F8F8F8",
     "button.background": "#3B82F6",
